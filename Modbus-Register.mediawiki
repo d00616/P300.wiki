@@ -1,4 +1,4 @@
-Register
+Modbus Register P300
 
 {|
 !Address
