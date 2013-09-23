@@ -13,6 +13,18 @@ Register
 |rw
 |Grundeinstellung Volumenstrom
 |-
+|2
+|rw
+|Weekday
+|-
+|3
+|rw
+|Hour
+|-
+|4
+|rw
+|Minute
+|-
 |16
 |r
 |T1
