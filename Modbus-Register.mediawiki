@@ -15,7 +15,7 @@ Modbus Register P300
 |-
 |2
 |rw
-|Weekday
+|Weekday (1=Mo, 2=Tu, 4=We, 8=Th, 16=Fr, 32=Sa, 64=Su) 
 |-
 |3
 |rw
