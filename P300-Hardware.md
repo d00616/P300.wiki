@@ -1,0 +1,3 @@
+CPU: NXP P89LPC936F
+
+Real Time Clock: PCF8563T
