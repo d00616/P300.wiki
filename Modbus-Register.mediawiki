@@ -85,7 +85,7 @@ No warranty for correctness or anything other. You may damage your health, life,
 |-
 |1043
 |r
-|Error Countdown (seconds)
+|Error/Startup Countdown (seconds)
 |-
 |}
 
