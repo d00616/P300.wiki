@@ -65,7 +65,7 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |-
 |1027
 |r
-|Error Countdown (seconds)
+|H=?,L=0|1 1=calibrated 0=uncalibrated
 |-
 |1032
 |r
@@ -78,5 +78,9 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |1034
 |r
 |H=S1/2,L=S2/2
+|-
+|1043
+|r
+|Error Countdown (seconds)
 |-
 |}
