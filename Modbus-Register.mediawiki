@@ -31,6 +31,18 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |rw
 |0=Unkalibriert, 1=Kalibriert
 |-
+|13
+|rw
+|04=>Raumlaufabhängige Feuerstätte, 00=>Keine oder geschlossene Feuerstätte
+|-
+|14
+|rw
+|Sommerbypass Max
+|-
+|15
+|rw
+|Sommerbypass Min
+|-
 |16
 |r
 |T1
@@ -55,6 +67,10 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |r
 |S2/2
 |-
+|24
+|r
+|Vorheizregisterstatus
+|-
 |1024
 |r
 |H=Register 0, L=Register 1
@@ -66,26 +82,6 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |...
 |...
 |...
-|-
-|1030
-|r
-|H=?,L= 04=>Raumlaufabhängige Feuerstätte, 00=>Keine oder geschlossene Feuerstätte
-|-
-|1031
-|r
-|H=Bypass max,L=Bypass min
-|-
-|1032
-|r
-|H=T1,L=T2
-|-
-|1033
-|r
-|H=T3,L=T4
-|-
-|1034
-|r
-|H=S1/2,L=S2/2
 |-
 |1036
 |r
