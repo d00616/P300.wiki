@@ -49,15 +49,26 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |-
 |1025
 |r
-|H=Weekday (2^Day), L=Stunde
+|H=Weekday (2^Day), L=Hour
 |-
 |1026
 |r
 |H=Minute, L=?
 |-
-
 |1027
 |r
 |Error Countdown (seconds)
+|-
+|1032
+|r
+|H=T1,L=T2
+|-
+|1033
+|r
+|H=T3,L=T4
+|-
+|1034
+|r
+|H=S1/2,L=S2/2
 |-
 |}
