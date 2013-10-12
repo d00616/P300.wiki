@@ -28,8 +28,8 @@ No warranty for correctness or anything other. You may damage your health, life,
 |Minute
 |-
 |7
-|r
-|0=Unkalibriert, 1=Kalibriert
+|rw
+|0=Unkalibriert, 1=Kalibriert (read), 1=Kalibrieren(write)
 |-
 |13
 |rw
