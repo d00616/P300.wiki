@@ -87,6 +87,10 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |r
 |H=S1/2,L=S2/2
 |-
+|1036
+|r
+|H=Vorheizregisterstatus,L=?
+|-
 |1043
 |r
 |Error Countdown (seconds)
