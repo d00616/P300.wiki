@@ -1,6 +1,6 @@
 Modbus Register P300
 
-Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller can die after 100,000 write cycles.
+No warranty for correctness or anything other. You may damage your health, life, house or equipment. Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller can die after 100,000 write cycles.
 
 {|
 !Address
