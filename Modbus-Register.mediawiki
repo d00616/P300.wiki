@@ -83,7 +83,7 @@ No warranty for correctness or anything other. You may damage your health, life,
 |rw
 |Programm 0
 |-
-|512-517
+|518-523
 |rw
 |Programm 1
 |-
@@ -109,7 +109,7 @@ No warranty for correctness or anything other. You may damage your health, life,
 |-
 |}
 
-Jedes Programm aus dem Programmbereich 0x200 (512) besteht aus 6 Registern.
+Jedes Programm aus dem Programmbereich 0x200 (512) besteht aus 6 Registern. Es gibt 20 Programmspeicherplätze (P300)
 {|
 !Offset
 !Description
