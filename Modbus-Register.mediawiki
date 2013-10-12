@@ -27,6 +27,14 @@ No warranty for correctness or anything other. You may damage your health, life,
 |rw
 |Minute
 |-
+|5
+|?
+|Wird beim Einschalten von Sender gelesen
+|-
+|6
+|?
+|Wird beim Einschalten von Sender gelesen
+|-
 |7
 |rw
 |0=Unkalibriert, 1=Kalibriert (read), 1=Kalibrieren(write)
