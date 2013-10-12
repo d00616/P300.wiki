@@ -28,7 +28,7 @@ No warranty for correctness or anything other. You may damage your health, life,
 |Minute
 |-
 |7
-|rw
+|r
 |0=Unkalibriert, 1=Kalibriert
 |-
 |13
