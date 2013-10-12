@@ -27,6 +27,10 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |rw
 |Minute
 |-
+|7
+|rw
+|0=Unkalibriert, 1=Kalibriert
+|-
 |16
 |r
 |T1
@@ -53,19 +57,15 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |-
 |1024
 |r
-|H=Stufe, L=Volumenstrom/10
+|H=Register 0, L=Register 1
 |-
 |1025
 |r
-|H=Weekday (2^Day), L=Hour
+|H=Register 2, L=Register 3
 |-
-|1026
-|r
-|H=Minute, L=?
-|-
-|1027
-|r
-|H=?,L= 1=>calibrated 0=>uncalibrated
+|...
+|...
+|...
 |-
 |1030
 |r
@@ -96,3 +96,5 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |Error Countdown (seconds)
 |-
 |}
+
+Register >0x400 (1024) sind komprimierte Register und werden von der Fernbedieung abgefragt. Im Register 0x400 steht im H-Byte Register 0 und im L-Byte Register 1. Im Register 401 steht im H-Byte Register 2 und im L-Byte Register 3 u.s.w.
