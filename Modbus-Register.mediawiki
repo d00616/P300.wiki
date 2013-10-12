@@ -79,6 +79,18 @@ No warranty for correctness or anything other. You may damage your health, life,
 |r
 |L-Byte Startup Countdown -> 1043
 |-
+|512-517
+|rw
+|Programm 0
+|-
+|512-517
+|rw
+|Programm 1
+|-
+|...
+|...
+|...
+|-
 |1024
 |r
 |H=Register 0, L=Register 1
@@ -94,6 +106,31 @@ No warranty for correctness or anything other. You may damage your health, life,
 |1043
 |r
 |Error/Startup Countdown (seconds) (register 38/39)
+|-
+|}
+
+Jedes Programm aus dem Programmbereich 0x200 (512) besteht aus 6 Registern.
+{|
+!Offset
+!Description
+|-
+|0
+|Stufe
+|-
+|1
+|Aktive Wochentag(e) Bitmask 1=Montag 2=Dienstag 3=Montag+Dienstag...
+|-
+|2
+|Startstunde
+|-
+|3
+|Startminute
+|-
+|4
+|Endestunde
+|-
+|5
+|Endeminute
 |-
 |}
 
