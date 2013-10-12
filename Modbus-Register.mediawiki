@@ -67,6 +67,10 @@ Don't write to often to P300 registers. A EEPROM Cell of P300 microcontroller ca
 |r
 |H=?,L= 1=>calibrated 0=>uncalibrated
 |-
+|1030
+|r
+|H=?,L= 04=>Raumlaufabhängige Feuerstätte, 00=>Keine oder geschlossene Feuerstätte
+|-
 |1031
 |r
 |H=Bypass max,L=Bypass min
