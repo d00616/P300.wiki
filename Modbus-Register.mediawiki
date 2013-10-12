@@ -71,6 +71,14 @@ No warranty for correctness or anything other. You may damage your health, life,
 |r
 |Vorheizregisterstatus
 |-
+|38
+|r
+|H-Byte Startup Countdown -> 1043
+|-
+|39
+|r
+|L-Byte Startup Countdown -> 1043
+|-
 |1024
 |r
 |H=Register 0, L=Register 1
@@ -85,7 +93,7 @@ No warranty for correctness or anything other. You may damage your health, life,
 |-
 |1043
 |r
-|Error/Startup Countdown (seconds)
+|Error/Startup Countdown (seconds) (register 38/39)
 |-
 |}
 
