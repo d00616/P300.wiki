@@ -73,11 +73,11 @@ No warranty for correctness or anything other. You may damage your health, life,
 |-
 |38
 |r
-|H-Byte Startup Countdown -> 1043
+|H-Byte Startup Countdown -> Register 1043
 |-
 |39
 |r
-|L-Byte Startup Countdown -> 1043
+|L-Byte Startup Countdown -> Register 1043
 |-
 |512-517
 |rw
