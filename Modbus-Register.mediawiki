@@ -37,7 +37,7 @@ No warranty for correctness or anything other. You may damage your health, life,
 |-
 |7
 |rw
-|0=Kalibriert, 1=Unkalibriert (read), 1=Kalibrieren(write)
+|0=Kalibriert?, 1=Unkalibriert (read)?, 1=Kalibrieren(write)
 |-
 |13
 |rw
