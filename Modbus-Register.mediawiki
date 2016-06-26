@@ -42,6 +42,7 @@ No warranty for correctness or anything other. You may damage your health, life,
 |8
 |r
 |0=Bypass aus, 2=Bypass ein
+|-
 |13
 |rw
 |04=>Raumlaufabhängige Feuerstätte, 00=>Keine oder geschlossene Feuerstätte
