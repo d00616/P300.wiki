@@ -39,10 +39,6 @@ No warranty for correctness or anything other. You may damage your health, life,
 |rw
 |1=Kalibrieren(write)
 |-
-|8
-|r
-|0=Bypass aus, 2=Bypass ein
-|-
 |13
 |rw
 |04=>Raumlaufabhängige Feuerstätte, 00=>Keine oder geschlossene Feuerstätte
@@ -78,6 +74,10 @@ No warranty for correctness or anything other. You may damage your health, life,
 |21
 |r
 |S2/2
+|-
+|22
+|r
+|0=Sommer Bypass aus, 2=Sommer Bypass ein
 |-
 |24
 |r
