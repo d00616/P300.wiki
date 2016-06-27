@@ -89,14 +89,6 @@ No warranty for correctness or anything other. You may damage your health, life,
 |-
 |34
 |r
-|H-Byte Ventilatoren-Umdrehungen (S1)
-|-
-|33
-|r
-|H-Byte Ventilatoren-Umdrehungen (S1)
-|-
-|34
-|r
 |L-Byte Ventilatoren-Umdrehungen (S1)
 |-
 |35
