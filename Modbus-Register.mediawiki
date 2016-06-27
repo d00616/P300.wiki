@@ -83,6 +83,10 @@ No warranty for correctness or anything other. You may damage your health, life,
 |r
 |Kalibrierungsstatus 0=unkalibriert, 2=kalibrierung aktiv, 3=kalibrierung abgeschlossen
 |-
+|30
+|r
+|Sommer Bypass: 127=inaktiv 255=aktiv
+|-
 |33
 |r
 |H-Byte Ventilatoren-Umdrehungen (S1)
