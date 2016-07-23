@@ -29,11 +29,11 @@ No warranty for correctness or anything other. You may damage your health, life,
 |-
 |5
 |?
-|Wird beim Einschalten vom Controller der Fernbedienung gelesen
+|Adresse der Fernbedienung Teil 1
 |-
 |6
 |?
-|Wird beim Einschalten vom Controller der Fernbedienung gelesen
+|Adresse der Fernbedienung Teil 2
 |-
 |7
 |rw
